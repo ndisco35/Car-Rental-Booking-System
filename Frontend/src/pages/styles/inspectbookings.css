@@ -1,0 +1,79 @@
+.bookings-container {
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.booking-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.booking-card {
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  padding: 12px;
+  flex: 1 1 300px;
+  margin:0 auto;
+  align-items: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.booking-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.booking-image {
+  width: 70%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.booking-details h3 {
+  margin: 5px 0;
+  font-size: 18px;
+  text-align: center;
+}
+
+.booking-details p {
+  margin: 3px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.checkout-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #ddd;
+  padding-top: 12px;
+}
+
+.checkout-btn {
+  background-color: #28a745;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.checkout-btn:hover {
+  background-color: #218838;
+}
+
+.loading, .error {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 18px;
+  color: #333;
+}

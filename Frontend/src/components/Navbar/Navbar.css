@@ -1,0 +1,160 @@
+/* Navbar base */
+.custom-navbar {
+  background: linear-gradient(90deg, #0f172a, #09267a); /* sleek dark-blue gradient */
+  padding: 0.6rem 0.3rem;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+
+/* Logo */
+.navbar-logo {
+  height: 42px;
+  width: auto;
+  margin-right: 0.6rem;
+  
+}
+.brand-text {
+  color: #ffffff;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+/* Default link styles (applies to all sizes) */
+.navbar-nav .nav-link {
+  color: rgba(255,255,255,0.92);
+  font-weight: 500;
+  transition: color 0.18s ease, transform 0.18s ease;
+  padding: 0.4rem 0.6rem;
+}
+.navbar-nav .nav-link:hover {
+  color: #ffd166;
+  transform: translateY(-1px);
+}
+
+/* Signup button base */
+.signup-btn {
+  color: #a9afb9;
+  background: linear-gradient(90deg, #ffd166, #ff9a3c);
+  border: none;
+  padding: 0.45rem 1.1rem;
+  border-radius: 24px;
+  font-weight: 700;
+  box-shadow: 0 6px 18px rgba(255,149,0,0.12);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+/* Desktop hover */
+.signup-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(255,149,0,0.14);
+}
+
+/* Toggler icon: white hamburger */
+.navbar-toggler {
+   border: 1.5px solid #fff !important; /* white border */
+  border-radius: 6px; 
+  color:white;
+  outline:white;
+}
+
+  .navbar .navbar-toggler-icon {
+  background-image: url("../../asset/menu.png") !important;
+  background-size: contain !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  width: 1.5rem;
+  height: 1.5rem;
+   /* white border */
+  border-radius: 6px; 
+}
+/* ---------------------
+   MOBILE: max-width up to large breakpoint (lg = 992px)
+   We only apply the sliding collapse + centering on small screens.
+   --------------------- */
+@media (max-width: 991.98px) {
+  /* collapse transition (only on mobile) */
+  .navbar-collapse {
+    overflow: hidden;
+    max-height: 0;
+    transition: max-height 0.42s cubic-bezier(.2,.9,.2,1);
+  }
+  .navbar-collapse.show {
+    max-height: 300px; /* comfortably large to fit menu; adjust if you add lots of items */
+  }
+
+  /* stack nav items vertically and center them */
+  .navbar-nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.25rem;
+    width: 100%;
+    padding-top: 0.6rem;
+    position:absolute;
+    top:65px;
+    background: #0f172a;
+    left:0px;
+    height: 400px;
+    z-index: 99;
+  
+  }
+
+  .navbar-nav .nav-item {
+    width: 100%;
+    text-align: center;
+  }
+
+  .navbar-nav .nav-link {
+    display: inline-block;
+    width: 100%;
+    padding: 0.6rem 0;
+    color: #ffffff;
+  }
+
+  /* Center the signup button in mobile and make it full-ish width */
+  .signup-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 0.4rem 0 0.8rem;
+  }
+  .signup-btn {
+    width: auto;
+    min-width: 180px;
+    text-align: center;
+  }
+}
+
+/* ---------------------
+   DESKTOP: make sure collapse is visible by default and links are inline
+   --------------------- */
+@media (min-width: 992px) {
+  .navbar-collapse {
+    max-height: none !important;
+    overflow: visible;
+  }
+
+  .navbar-nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.25rem;
+    
+  }
+
+  /* keep the signup button pushed to the right visually —
+     ms-auto on UL ensures items are right aligned; we still add a small margin */
+  .signup-wrapper {
+    margin-left: 0.8rem;
+  }
+
+  .signup-btn {
+    min-width: 120px;
+  }
+}
+
+/* small polish for accessibility */
+.nav-link:focus, .signup-btn:focus {
+  outline: 3px solid rgba(255,209,102,0.18);
+  outline-offset: 2px;
+}

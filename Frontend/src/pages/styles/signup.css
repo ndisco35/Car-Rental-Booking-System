@@ -1,0 +1,92 @@
+/* Wrapper container with 3D shadow */
+.form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e0e7ff, #f3f4f6);
+  padding: 40px 20px;
+}
+
+.registration-form {
+  background: #ffffff;
+  padding: 40px 30px;
+  border-radius: 16px;
+  box-shadow:
+    0 20px 30px rgba(0, 0, 0, 0.1),
+    0 10px 10px rgba(0, 0, 0, 0.05),
+    0 4px 6px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 500px;
+  transition: all 0.3s ease-in-out;
+}
+
+.registration-form h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 28px;
+  color: #111827;
+}
+
+.form-group {
+  margin-bottom: 20px;
+   border: 1px  #f1e423;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #040801;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #3f69f5;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: border-color 0.3s ease;
+  color:black;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #f7f456;
+  outline: none;
+  background-color: #fff;
+}
+
+/* Submit Button with 3D shadow */
+.submit-btn {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+ background: linear-gradient(90deg, #ffd166, #ff9a3c);
+  color: #fff;
+  cursor: pointer;
+  box-shadow:
+    0 10px 15px rgba(234, 248, 107, 0.3),
+    0 4px 6px rgba(241, 232, 103, 0.2);
+  transition: background 0.3s ease;
+}
+
+.submit-btn:hover {
+  background: linear-gradient(to right, #ebe188, #f8d563);
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .registration-form {
+    padding: 30px 20px;
+  }
+
+  .registration-form h2 {
+    font-size: 24px;
+  }
+}
+ 
